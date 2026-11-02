@@ -67,3 +67,4 @@ userSchema.methods.comparePassword = async function (candidatePassword) {
 - Never store plaintext passwords in a database.
 - bcrypt provides automated salt generation and adjustable work factor.
 - Mongoose `pre('save')` hooks automate hashing cleanly before persistence.
+

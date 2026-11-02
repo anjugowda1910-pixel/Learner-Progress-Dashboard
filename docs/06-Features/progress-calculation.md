@@ -76,3 +76,4 @@ const calculateOverallProgress = (completedUnits, totalUnits) => {
 - Progress is never hardcoded.
 - In-progress units do not artificially inflate the completion percentage; they are reported as distinct metrics.
 - Skill proficiencies are derived from actual practice exercises.
+

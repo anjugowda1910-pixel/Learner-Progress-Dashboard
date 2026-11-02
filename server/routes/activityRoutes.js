@@ -10,3 +10,4 @@ router.get('/me', protect, getMyActivities);
 router.get('/:userId', protect, getActivityByUserId);
 
 module.exports = router;
+

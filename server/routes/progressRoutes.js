@@ -15,3 +15,4 @@ router.get('/:userId', protect, getProgressByUserId);
 router.put('/:unitId', protect, updateUnitProgress);
 
 module.exports = router;
+

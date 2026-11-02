@@ -7,3 +7,4 @@ router.get('/', protect, getChapters);
 router.get('/:id', protect, getChapterById);
 
 module.exports = router;
+

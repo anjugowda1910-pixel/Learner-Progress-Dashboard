@@ -89,3 +89,4 @@ const parseJwt = (token) => {
 - JWT enables stateless authentication across distributed web architectures.
 - It comprises Header, Payload, and Signature.
 - Signature verification guarantees token integrity without querying a session database.
+
