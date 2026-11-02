@@ -88,3 +88,4 @@ Inserting a unit document into the `units` collection:
 - MongoDB stores data as flexible BSON documents inside collections.
 - Primary keys are 12-byte `ObjectId`s with embedded creation timestamps.
 - Use referencing for unbounded one-to-many relationships to avoid the 16MB limit.
+

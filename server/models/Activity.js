@@ -61,3 +61,4 @@ const activitySchema = new mongoose.Schema(
 activitySchema.index({ userId: 1, timestamp: -1 });
 
 module.exports = mongoose.model('Activity', activitySchema);
+

@@ -83,3 +83,4 @@ try {
 - Mongoose enforces schema validation and data integrity on top of schema-less MongoDB.
 - Pre-save hooks automate critical security tasks like password hashing.
 - `select: false` protects sensitive fields from accidental exposure.
+

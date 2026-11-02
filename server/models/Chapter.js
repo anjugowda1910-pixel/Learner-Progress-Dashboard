@@ -38,3 +38,4 @@ const chapterSchema = new mongoose.Schema(
 chapterSchema.index({ courseId: 1, sequenceOrder: 1 });
 
 module.exports = mongoose.model('Chapter', chapterSchema);
+

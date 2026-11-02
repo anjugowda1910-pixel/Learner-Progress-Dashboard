@@ -48,3 +48,4 @@ const promptSchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model('Prompt', promptSchema);
+

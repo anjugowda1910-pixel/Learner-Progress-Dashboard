@@ -56,3 +56,4 @@ progressSchema.index({ userId: 1, unitId: 1 }, { unique: true });
 progressSchema.index({ userId: 1, courseId: 1, status: 1 });
 
 module.exports = mongoose.model('Progress', progressSchema);
+

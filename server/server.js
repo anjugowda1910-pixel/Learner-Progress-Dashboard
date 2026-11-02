@@ -50,6 +50,14 @@ app.get('/', (req, res) => {
   });
 });
 
+// API Routes
+app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/courses', require('./routes/courseRoutes'));
+app.use('/api/chapters', require('./routes/chapterRoutes'));
+app.use('/api/units', require('./routes/unitRoutes'));
+app.use('/api/progress', require('./routes/progressRoutes'));
+app.use('/api/activity', require('./routes/activityRoutes'));
+
 // 404 Handler for undefined routes
 app.use((req, res, next) => {
   res.status(404).json({
