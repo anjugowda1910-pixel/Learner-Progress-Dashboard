@@ -80,3 +80,4 @@ function LearnerGreeting({ name, streakDays }) {
 - React treats UI as a function of state: $\text{UI} = f(\text{State})$.
 - Component-based architecture encourages reusability and separation of concerns.
 - Virtual DOM diffing minimizes expensive browser re-paints.
+
