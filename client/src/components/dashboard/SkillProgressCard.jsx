@@ -113,3 +113,4 @@ export const SkillProgressCard = ({ skills }) => {
     </div>
   );
 };
+

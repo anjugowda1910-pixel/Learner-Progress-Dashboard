@@ -61,3 +61,4 @@ flowchart TD
 - State changes trigger Virtual DOM re-rendering.
 - Custom hooks like `useAuth()` encapsulate business logic and prevent duplicate code.
 - Context is ideal for low-frequency global updates like authentication.
+

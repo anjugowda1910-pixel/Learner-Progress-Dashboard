@@ -88,3 +88,4 @@ export const UnitCard = ({ unit, progressStatus, onSelectUnit }) => {
     </div>
   );
 };
+

@@ -227,3 +227,4 @@ export const RegisterPage = ({ onSwitchToLogin }) => {
     </div>
   );
 };
+

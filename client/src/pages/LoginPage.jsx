@@ -188,3 +188,4 @@ export const LoginPage = ({ onSwitchToRegister }) => {
     </div>
   );
 };
+

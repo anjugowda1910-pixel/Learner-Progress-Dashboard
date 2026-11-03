@@ -222,3 +222,4 @@ export const DashboardPage = ({ activeTab = 'dashboard' }) => {
     </div>
   );
 };
+

@@ -9,3 +9,4 @@ export const activityService = {
     return await api.get(`/activity/me?limit=${limit}`);
   },
 };
+

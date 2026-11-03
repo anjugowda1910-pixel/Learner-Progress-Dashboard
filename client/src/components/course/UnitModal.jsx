@@ -189,3 +189,4 @@ export const UnitModal = ({ unit, currentStatus, onClose, onProgressUpdated }) =
     </div>
   );
 };
+

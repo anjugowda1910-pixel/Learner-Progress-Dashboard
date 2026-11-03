@@ -24,3 +24,4 @@ export const courseService = {
     return await api.get(`/units/${unitId}`);
   },
 };
+

@@ -38,3 +38,4 @@ api.interceptors.request.use((config) => {
 $$\text{User Click} \longrightarrow \text{Component Handler} \longrightarrow \text{Service Call} \longrightarrow \text{Axios Interceptor} \longrightarrow \text{Express API} \longrightarrow \text{MongoDB}$$
 
 When data returns, React updates local state, re-renders the DOM, and closes any open modals.
+

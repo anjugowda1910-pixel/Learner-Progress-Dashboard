@@ -38,3 +38,4 @@ const filterUnits = (units = []) => {
 
 ## 3. Chapter Visibility Optimization
 If a chapter contains zero matching units under the active filter or search query, the entire chapter accordion is collapsed or hidden cleanly, avoiding visual clutter.
+

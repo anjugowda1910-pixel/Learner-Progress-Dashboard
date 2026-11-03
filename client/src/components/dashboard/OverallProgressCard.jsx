@@ -124,3 +124,4 @@ export const OverallProgressCard = ({ summary, onExploreCurriculum }) => {
     </div>
   );
 };
+

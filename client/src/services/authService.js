@@ -59,3 +59,4 @@ export const authService = {
     return !!localStorage.getItem('lingotran_token');
   },
 };
+

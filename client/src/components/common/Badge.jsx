@@ -69,3 +69,4 @@ export const SkillBadge = ({ skill }) => {
     </span>
   );
 };
+
