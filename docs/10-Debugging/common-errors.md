@@ -236,3 +236,4 @@ When something breaks, check in this order:
 7. Is the middleware applied?        → Check route file for `protect`
 8. Is the database seeded?           → npm run seed
 ```
+

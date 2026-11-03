@@ -195,3 +195,4 @@ try {
 | `ValidationError` | Schema constraint violated | Check required fields |
 | `MongoServerError E11000` | Duplicate unique index | Handle with try/catch, return 409 |
 | `MongoNetworkError` | MongoDB not running | Start mongod daemon |
+

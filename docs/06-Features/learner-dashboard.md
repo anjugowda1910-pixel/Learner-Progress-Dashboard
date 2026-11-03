@@ -153,3 +153,4 @@ useEffect(() => {
 ```
 
 This pattern is called a **counter trigger** — incrementing a counter forces the `useEffect` to re-run without needing to know what specifically changed.
+

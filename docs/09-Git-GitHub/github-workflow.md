@@ -179,3 +179,4 @@ jobs:
 | Wrong branch | `git stash`, `git checkout correct-branch`, `git stash pop` |
 | Want to undo last commit | `git reset --soft HEAD~1` (keeps changes) |
 | `node_modules` accidentally committed | Add to `.gitignore`, `git rm -r --cached node_modules/`, commit |
+

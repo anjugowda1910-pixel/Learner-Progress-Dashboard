@@ -205,3 +205,4 @@ git show abc1234:server/models/User.js
 ```
 
 > ⚠️ Never use `git reset --hard` unless you're sure — it discards your working directory changes permanently.
+

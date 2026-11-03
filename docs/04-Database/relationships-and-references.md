@@ -162,3 +162,4 @@ Matching the index direction to query direction makes the database return result
 | Unlimited growth potential | ❌ | ✅ |
 
 **Our decision:** Units and Prompts grow unboundedly (Lingotran adds more over time), must be queried independently, and `Progress` must reference individual units → **always reference, never embed**.
+

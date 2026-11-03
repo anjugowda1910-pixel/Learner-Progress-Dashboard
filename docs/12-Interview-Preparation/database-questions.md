@@ -167,3 +167,4 @@ Every API query is scoped by `userId = req.user._id` (set by `protect` middlewar
 2. The `GET /api/progress/:userId` endpoint returns 403 if the requested userId doesn't match `req.user._id`
 
 This is enforced server-side — client-side checks are UX only.
+

@@ -175,3 +175,4 @@ Or manually with tools like:
 - **Postman** (GUI)
 - **Thunder Client** (VS Code extension)
 - **Browser DevTools** (GET endpoints only)
+

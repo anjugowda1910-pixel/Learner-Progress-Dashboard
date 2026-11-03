@@ -159,3 +159,4 @@ This pattern is known as **Separation of Concerns (SoC)** — each layer has one
 - Database schema changes → only model changes
 
 This is the foundation of maintainable, scalable backend architecture.
+

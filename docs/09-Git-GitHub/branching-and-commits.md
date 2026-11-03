@@ -160,3 +160,4 @@ test: implement automated test suite, debugging analysis, and interview preparat
 12 integration tests covering auth flows, curriculum API, progress calculations,
 dynamic recalculation (58%→67%), and cross-learner data isolation (403).
 ```
+

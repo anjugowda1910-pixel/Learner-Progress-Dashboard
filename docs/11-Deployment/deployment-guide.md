@@ -167,3 +167,4 @@ Deploying is optional but impressive. For the internship demo:
 - Document the live URL in your GitHub README
 
 Deployment demonstrates understanding of the full software delivery lifecycle, not just code writing.
+

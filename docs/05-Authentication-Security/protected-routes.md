@@ -181,3 +181,4 @@ const logout = () => {
 ```
 
 > **Note:** JWT logout is "soft" — the token technically remains valid until its `exp` claim. For stricter logout, you would maintain a server-side token blacklist. For an internship project, client-side token removal is sufficient.
+

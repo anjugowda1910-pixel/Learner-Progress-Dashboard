@@ -164,3 +164,4 @@ For Project 2 (Cohort Analytics):
 - Compare learner's skill proficiency vs. class average
 - Identify weakest skill → recommend next unit in that skill
 - Track skill improvement over time (trend line per skill)
+

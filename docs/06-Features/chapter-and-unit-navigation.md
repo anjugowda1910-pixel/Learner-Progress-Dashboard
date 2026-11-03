@@ -176,3 +176,4 @@ The controller builds this by:
 2. `Chapter.find({ courseId: id }).sort({ sequenceOrder: 1 })` — get ordered chapters
 3. For each chapter: `Unit.find({ chapterId: chapter._id }).sort({ sequenceOrder: 1 })` — get ordered units
 4. Assemble into nested structure and return
+

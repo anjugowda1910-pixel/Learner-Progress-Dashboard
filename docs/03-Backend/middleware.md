@@ -187,3 +187,4 @@ app.use(logger);
 ```
 
 This is how production frameworks like Morgan work — they're just middleware functions.
+

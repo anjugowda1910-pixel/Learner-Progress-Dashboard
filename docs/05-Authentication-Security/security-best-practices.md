@@ -216,3 +216,4 @@ Never return 200 for errors — it confuses clients and hides security issues.
 | CORS enabled (dev: open, prod: restrict) | ✅ |
 | Input validation before database operations | ✅ |
 | No secrets hardcoded in source files | ✅ |
+

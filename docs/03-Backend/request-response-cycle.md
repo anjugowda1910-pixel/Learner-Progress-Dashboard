@@ -161,3 +161,4 @@ try {
 | 500 Internal Server Error | MongoDB not running | Start mongod daemon |
 | CORS error in browser | cors() missing or wrong config | Ensure `app.use(cors())` before routes |
 | `req.body` is undefined | `express.json()` not applied | Add `app.use(express.json())` |
+

@@ -164,3 +164,4 @@ Run 1: 12 units, 1 user, 7 progress records  ← clean
 Run 2: 12 units, 1 user, 7 progress records  ← same
 Run 3: 12 units, 1 user, 7 progress records  ← consistent
 ```
+

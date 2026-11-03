@@ -216,3 +216,4 @@ c187e20 feat: build learner dashboard with curriculum navigation, skill charts, 
 ---
 
 *Built as part of the Lingotran internship program — Anju A. Gowda, 2026*
+

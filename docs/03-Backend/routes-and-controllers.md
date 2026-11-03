@@ -150,3 +150,4 @@ const getUnitById = async (req, res) => {
 | 403 | Forbidden — authenticated but not allowed |
 | 404 | Not Found — resource doesn't exist |
 | 500 | Internal Server Error — unexpected crash |
+

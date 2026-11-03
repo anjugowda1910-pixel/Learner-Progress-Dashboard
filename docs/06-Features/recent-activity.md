@@ -159,3 +159,4 @@ await Activity.create([
 | **Grows** | Bounded (1 per unit per learner) | Unbounded (every session adds a record) |
 
 The `Progress` collection tells you **where a learner is**. The `Activity` collection tells you **how they got there**.
+
