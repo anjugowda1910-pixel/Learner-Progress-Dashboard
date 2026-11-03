@@ -45,3 +45,4 @@ When a learner clicks **"Complete Unit"** inside the `UnitModal`:
 
 ### Q3: What happens when an invalid JWT or an expired token is supplied?
 *Answer:* The `authMiddleware.protect` function uses `jwt.verify()`. If the signature fails or the token has expired, it catches the error and immediately returns HTTP 401 Unauthorized with a structured error JSON, halting request execution before reaching controllers.
+

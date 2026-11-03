@@ -109,7 +109,23 @@ export const Navbar = ({ activeTab, setActiveTab }) => {
                 transition: 'all 0.15s ease',
               }}
             >
-              Course Curriculum
+              Curriculum
+            </button>
+            <button
+              onClick={() => setActiveTab('profile')}
+              style={{
+                padding: '0.5rem 0.875rem',
+                borderRadius: 'var(--radius-sm)',
+                fontSize: '0.875rem',
+                fontWeight: 600,
+                border: 'none',
+                background: activeTab === 'profile' ? 'var(--primary-light)' : 'transparent',
+                color: activeTab === 'profile' ? 'var(--primary)' : 'var(--neutral-muted)',
+                cursor: 'pointer',
+                transition: 'all 0.15s ease',
+              }}
+            >
+              Profile & Badges
             </button>
           </div>
         </div>

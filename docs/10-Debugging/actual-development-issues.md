@@ -79,3 +79,4 @@ The development sandbox environment enforces strict network isolation. Connectin
 ### 3.5 Key Learning
 - **Distinguish Network Error Codes:** `ECONNREFUSED` means the daemon is offline; `EACCES` means the security policy blocked socket creation.
 - Keep application code cleanly separated from environment privileges.
+

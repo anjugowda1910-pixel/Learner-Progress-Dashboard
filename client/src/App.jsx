@@ -5,6 +5,7 @@ import { Navbar } from './components/layout/Navbar';
 import { LoginPage } from './pages/LoginPage';
 import { RegisterPage } from './pages/RegisterPage';
 import { DashboardPage } from './pages/DashboardPage';
+import { ProfilePage } from './pages/ProfilePage';
 import { Sparkles, RefreshCw } from 'lucide-react';
 
 function AppContent() {
@@ -59,7 +60,11 @@ function AppContent() {
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Navbar activeTab={activeTab} setActiveTab={setActiveTab} />
       <main style={{ flex: 1 }}>
-        <DashboardPage activeTab={activeTab} />
+        {activeTab === 'profile' ? (
+          <ProfilePage />
+        ) : (
+          <DashboardPage activeTab={activeTab} />
+        )}
       </main>
       <footer
         style={{
